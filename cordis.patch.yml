@@ -1,0 +1,5 @@
+# Session board bundle: one Host plugin row. The browser half is declared by
+# `dsh.client` in package.json and loaded by the web client module system.
+- insert:
+    - id: session-board
+      name: 'dsh-session-board'

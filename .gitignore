@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.env
+
+# Plugin runtime data
+boards.json
+*.corrupt-*

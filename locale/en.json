@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session board",
+    "description": "Adds a per-conversation board: generate a one-round outline, or capture words and sentences selected in an answer. Select cards and choose “Add to context” to keep them in later model requests until removed, or “One message only” to insert them into the composer. Open it from the Board button under the composer; the panel floats on the right or docks as a sidebar tab. Outline generation makes one extra request with the session model and never writes to the chat; board data stays in $DSH_HOME/session-board/boards.json when the plugin is off."
+  }
+}
